@@ -1,4 +1,4 @@
-# EvalGate by Kasera Labs
+# EvalGate 
 
 Zero-latency deterministic LLM prompt-injection firewall, PII/secret redactor, and token-level RAG faithfulness CI gate.
 

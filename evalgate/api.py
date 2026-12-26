@@ -1,4 +1,4 @@
-"""Kasera Labs — EvalGate Guardrail & Eval Microservice (v1.1.0)."""
+"""EvalGate Guardrail & Eval Microservice (v1.1.0)."""
 from __future__ import annotations
 
 import os
@@ -8,7 +8,7 @@ from pydantic import BaseModel, Field
 from evalgate.core import check_prompt_injection, redact_pii, score_faithfulness
 
 app = FastAPI(
-    title="Kasera Labs — EvalGate API",
+    title="EvalGate API",
     description="Deterministic LLM prompt-injection firewall, PII/secret redactor & RAG faithfulness CI gate.",
     version="1.1.0",
 )
@@ -28,11 +28,11 @@ class GuardRequest(BaseModel):
 
 @app.get("/health")
 async def health():
-    return {"status": "ok", "organization": "Kasera Labs", "service": "evalgate", "version": "1.1.0"}
+    return {"status": "ok", "service": "evalgate", "version": "1.1.0"}
 
 @app.get("/v1/usage")
 async def usage_metrics(_key: str = Depends(verify_api_key)):
-    return {"organization": "Kasera Labs", "metrics": USAGE_STATS}
+    return {"metrics": USAGE_STATS}
 
 @app.post("/v1/evaluate")
 async def evaluate_turn(req: GuardRequest, _key: str = Depends(verify_api_key)):

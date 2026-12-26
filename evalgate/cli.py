@@ -11,7 +11,6 @@ def main() -> None:
     args = parser.parse_args()
 
     out = {
-        "brand": "Kasera Labs",
         "injection": check_prompt_injection(args.prompt),
         "pii": redact_pii(args.response),
         "faithfulness": score_faithfulness(args.response, args.context) if args.response else None,
