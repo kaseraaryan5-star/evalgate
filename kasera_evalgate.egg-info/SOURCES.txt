@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+evalgate/__init__.py
+evalgate/api.py
+evalgate/cli.py
+evalgate/core.py
+kasera_evalgate.egg-info/PKG-INFO
+kasera_evalgate.egg-info/SOURCES.txt
+kasera_evalgate.egg-info/dependency_links.txt
+kasera_evalgate.egg-info/entry_points.txt
+kasera_evalgate.egg-info/requires.txt
+kasera_evalgate.egg-info/top_level.txt
+tests/test_evalgate.py
